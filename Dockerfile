@@ -1,40 +1,13 @@
 FROM python:3.11-slim
-
-# Install system dependencies
-RUN apt-get update && apt-get install -y --no-install-recommends \
-    build-essential \
-    curl \
-    ca-certificates \
-    && rm -rf /var/lib/apt/lists/*
-
-# Install uv
-ENV COPYFILE_DISABLE=1
-ENV UV_SYSTEM_INSTALL=1
-RUN curl -LsSf https://astral.sh/uv/install.sh | sh
-
-# Set work directory
 WORKDIR /app
-
-# Copy requirements and install
-COPY pyproject.toml uv.lock ./
-RUN uv venv --python 3.11 && \
-    uv sync --locked --frozen
-
-# Copy project code
+COPY pyproject.toml uv.lock README.md ./
 COPY src ./src
-COPY scripts ./scripts
-COPY app.py .
-
-# Create non-root user
-RUN useradd --create-home --shell /bash app && \
-    chown -R app:app /app
-USER app
-
-# Expose Streamlit port
+RUN pip install --no-cache-dir uv==0.13.7 && uv sync --locked --no-dev --no-cache
+COPY .streamlit ./.streamlit
+COPY app.py ./
+COPY data/processed ./data/processed
+COPY reports ./reports
+COPY models ./models
 EXPOSE 8501
-
-# Launch Streamlit
-CMD ["uv", "run", "streamlit", "run", "app.py", \
-     "--server.port=8501", \
-     "--server.address=0.0.0.0", \
-     "--browser.serverAddress='localhost'"]
+HEALTHCHECK --interval=30s --timeout=5s --start-period=30s CMD python -c "from urllib.request import urlopen; urlopen('http://127.0.0.1:8501/_stcore/health', timeout=4)"
+CMD [".venv/bin/streamlit", "run", "app.py", "--server.address=0.0.0.0", "--server.port=8501"]

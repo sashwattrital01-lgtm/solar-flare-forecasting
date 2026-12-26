@@ -1,0 +1,169 @@
+{
+  "generated_utc": "2026-12-26T04:27:53Z",
+  "source": "NASA Solar Dynamics Observatory (SDO) Atmospheric Imaging Assembly (AIA)",
+  "provider": "Helioviewer.org screenshot API v2 (single-channel full-disk frames)",
+  "attribution": "NASA SDO/AIA (171, 193, 211, 304 \u00c5) via Helioviewer.org",
+  "hero": {
+    "timestamp": "2014-02-25T00:55:00Z",
+    "channels": [
+      "171",
+      "193",
+      "211",
+      "304"
+    ],
+    "image": "hero_composite.jpg",
+    "width": 1000,
+    "height": 1000,
+    "bytes": 254587,
+    "blend": "R=0.95*304+0.45*193+0.25*171; G=0.85*171+0.40*193+0.15*304; B=0.85*211+0.25*193+0.20*171 (per-channel luminance, clipped)",
+    "sources": {
+      "171": "https://api.helioviewer.org/v2/takeScreenshot/?date=2014-02-25T00:55:00Z&imageScale=2.0&layers=[SDO,AIA,AIA,171,1,100]&x1=-1000&y1=-1000&x2=1000&y2=1000&display=true&watermark=false",
+      "193": "https://api.helioviewer.org/v2/takeScreenshot/?date=2014-02-25T00:55:00Z&imageScale=2.0&layers=[SDO,AIA,AIA,193,1,100]&x1=-1000&y1=-1000&x2=1000&y2=1000&display=true&watermark=false",
+      "211": "https://api.helioviewer.org/v2/takeScreenshot/?date=2014-02-25T00:55:00Z&imageScale=2.0&layers=[SDO,AIA,AIA,211,1,100]&x1=-1000&y1=-1000&x2=1000&y2=1000&display=true&watermark=false",
+      "304": "https://api.helioviewer.org/v2/takeScreenshot/?date=2014-02-25T00:55:00Z&imageScale=2.0&layers=[SDO,AIA,AIA,304,1,100]&x1=-1000&y1=-1000&x2=1000&y2=1000&display=true&watermark=false"
+    },
+    "downloaded_raw": [
+      "hero_171.png",
+      "hero_193.png",
+      "hero_211.png",
+      "hero_304.png"
+    ]
+  },
+  "events": [
+    {
+      "id": "x54_2012_03_07",
+      "episode_id": "FL-2012-012",
+      "timestamp": "2012-03-07T00:30:00Z",
+      "title": "X5.4 \u00b7 7 March 2012",
+      "description": "The strongest flare in the 2012\u20132016 GOES-15 record (peak 5.43e-4 W/m\u00b2 at 00:24 UTC), erupting from NOAA AR 11429 and visible as bright ribbons in 304 \u00c5.",
+      "channels": [
+        "193",
+        "304"
+      ],
+      "images": {
+        "193": {
+          "file": "x54_2012_03_07_193.jpg",
+          "width": 1000,
+          "height": 1000,
+          "bytes": 418306,
+          "source_url": "https://api.helioviewer.org/v2/takeScreenshot/?date=2012-03-07T00:30:00Z&imageScale=2.0&layers=[SDO,AIA,AIA,193,1,100]&x1=-1000&y1=-1000&x2=1000&y2=1000&display=true&watermark=false"
+        },
+        "304": {
+          "file": "x54_2012_03_07_304.jpg",
+          "width": 1000,
+          "height": 1000,
+          "bytes": 374540,
+          "source_url": "https://api.helioviewer.org/v2/takeScreenshot/?date=2012-03-07T00:30:00Z&imageScale=2.0&layers=[SDO,AIA,AIA,304,1,100]&x1=-1000&y1=-1000&x2=1000&y2=1000&display=true&watermark=false"
+        }
+      }
+    },
+    {
+      "id": "x32_2013_05_14",
+      "episode_id": "FL-2013-098",
+      "timestamp": "2013-05-14T01:15:00Z",
+      "title": "X3.2 \u00b7 14 May 2013",
+      "description": "Third of four X-class flares across 13\u201315 May 2013 (peak 3.23e-4 W/m\u00b2 at 01:11 UTC); the 131 \u00c5 channel highlights hot flaring plasma.",
+      "channels": [
+        "193",
+        "131"
+      ],
+      "images": {
+        "193": {
+          "file": "x32_2013_05_14_193.jpg",
+          "width": 1000,
+          "height": 1000,
+          "bytes": 427246,
+          "source_url": "https://api.helioviewer.org/v2/takeScreenshot/?date=2013-05-14T01:15:00Z&imageScale=2.0&layers=[SDO,AIA,AIA,193,1,100]&x1=-1000&y1=-1000&x2=1000&y2=1000&display=true&watermark=false"
+        },
+        "131": {
+          "file": "x32_2013_05_14_131.jpg",
+          "width": 1000,
+          "height": 1000,
+          "bytes": 330780,
+          "source_url": "https://api.helioviewer.org/v2/takeScreenshot/?date=2013-05-14T01:15:00Z&imageScale=2.0&layers=[SDO,AIA,AIA,131,1,100]&x1=-1000&y1=-1000&x2=1000&y2=1000&display=true&watermark=false"
+        }
+      }
+    },
+    {
+      "id": "x50_2014_02_25",
+      "episode_id": "FL-2014-191",
+      "timestamp": "2014-02-25T01:00:00Z",
+      "title": "X5.0 \u00b7 25 February 2014",
+      "description": "The strongest flare of 2014 in this dataset (peak 4.97e-4 W/m\u00b2 at 00:49 UTC).",
+      "channels": [
+        "193",
+        "304"
+      ],
+      "images": {
+        "193": {
+          "file": "x50_2014_02_25_193.jpg",
+          "width": 1000,
+          "height": 1000,
+          "bytes": 472325,
+          "source_url": "https://api.helioviewer.org/v2/takeScreenshot/?date=2014-02-25T01:00:00Z&imageScale=2.0&layers=[SDO,AIA,AIA,193,1,100]&x1=-1000&y1=-1000&x2=1000&y2=1000&display=true&watermark=false"
+        },
+        "304": {
+          "file": "x50_2014_02_25_304.jpg",
+          "width": 1000,
+          "height": 1000,
+          "bytes": 405168,
+          "source_url": "https://api.helioviewer.org/v2/takeScreenshot/?date=2014-02-25T01:00:00Z&imageScale=2.0&layers=[SDO,AIA,AIA,304,1,100]&x1=-1000&y1=-1000&x2=1000&y2=1000&display=true&watermark=false"
+        }
+      }
+    },
+    {
+      "id": "x22_2015_03_11",
+      "episode_id": "FL-2015-315",
+      "timestamp": "2015-03-11T16:30:00Z",
+      "title": "X2.2 \u00b7 11 March 2015",
+      "description": "One of only two X-class flares in 2015 (peak 2.20e-4 W/m\u00b2 at 16:22 UTC), during the declining phase of Solar Cycle 24.",
+      "channels": [
+        "193",
+        "211"
+      ],
+      "images": {
+        "193": {
+          "file": "x22_2015_03_11_193.jpg",
+          "width": 1000,
+          "height": 1000,
+          "bytes": 379277,
+          "source_url": "https://api.helioviewer.org/v2/takeScreenshot/?date=2015-03-11T16:30:00Z&imageScale=2.0&layers=[SDO,AIA,AIA,193,1,100]&x1=-1000&y1=-1000&x2=1000&y2=1000&display=true&watermark=false"
+        },
+        "211": {
+          "file": "x22_2015_03_11_211.jpg",
+          "width": 1000,
+          "height": 1000,
+          "bytes": 156676,
+          "source_url": "https://api.helioviewer.org/v2/takeScreenshot/?date=2015-03-11T16:30:00Z&imageScale=2.0&layers=[SDO,AIA,AIA,211,1,100]&x1=-1000&y1=-1000&x2=1000&y2=1000&display=true&watermark=false"
+        }
+      }
+    },
+    {
+      "id": "m76_2016_07_23",
+      "episode_id": "FL-2016-389",
+      "timestamp": "2016-07-23T05:30:00Z",
+      "title": "M7.6 \u00b7 23 July 2016",
+      "description": "The strongest flare of 2016 (peak 7.63e-5 W/m\u00b2 at 05:16 UTC) in a year with no X-class events \u2014 the quiet test regime.",
+      "channels": [
+        "193",
+        "304"
+      ],
+      "images": {
+        "193": {
+          "file": "m76_2016_07_23_193.jpg",
+          "width": 1000,
+          "height": 1000,
+          "bytes": 270693,
+          "source_url": "https://api.helioviewer.org/v2/takeScreenshot/?date=2016-07-23T05:30:00Z&imageScale=2.0&layers=[SDO,AIA,AIA,193,1,100]&x1=-1000&y1=-1000&x2=1000&y2=1000&display=true&watermark=false"
+        },
+        "304": {
+          "file": "m76_2016_07_23_304.jpg",
+          "width": 1000,
+          "height": 1000,
+          "bytes": 477364,
+          "source_url": "https://api.helioviewer.org/v2/takeScreenshot/?date=2016-07-23T05:30:00Z&imageScale=2.0&layers=[SDO,AIA,AIA,304,1,100]&x1=-1000&y1=-1000&x2=1000&y2=1000&display=true&watermark=false"
+        }
+      }
+    }
+  ]
+}

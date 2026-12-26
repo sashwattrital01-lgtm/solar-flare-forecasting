@@ -1,173 +1,56 @@
-# Solar Flare Forecasting
+# Helioscope · Solar Flare Forecasting
 
-**Predict next-24h solar flares from NASA SDO/AIA images and NOAA GOES X-ray flux**
+[![CI](https://github.com/sashwattrital01-lgtm/solar-flare-forecasting/actions/workflows/ci.yml/badge.svg)](https://github.com/sashwattrital01-lgtm/solar-flare-forecasting/actions/workflows/ci.yml) · [Executive brief](reports/solar_flare_forecasting_executive_brief.pdf) · [Data card](docs/data_card.md) · [Evaluation](docs/evaluation_protocol.md)
 
----
+**A simple measure of yesterday’s X-ray peak warned of 11 of 13 major flare episodes in 2016.** I compared that rule with boosted trees and a one-dimensional neural network. The CNN ranked hours slightly better by ROC-AUC, but the recent peak gave better average precision and F1.
 
-## Quick Start
+![Helioscope showing a historical solar image and results from the GOES-15 forecast replay](docs/assets/dashboard.png)
 
-```bash
-# Clone and setup
-git clone https://github.com/sashwattrital01-lgtm/solar-flare-forecasting.git
-cd solar-flare-forecasting
-uv venv --python 3.11
-uv sync --locked
+## What counted as a hit?
 
-# Download/verify data
-uv run scripts/download_data.py
+Each full hour asks whether the next 24 hours will contain a measured long-channel GOES-15 X-ray flux of at least 0.00001 W/m². Of 7,638 eligible test hours, 280 had a positive outcome. An episode can appear in many overlapping forecast windows.
 
-# Run tests
-uv run pytest -v
+| Model | ROC-AUC | Average precision | Recall | F1 | Episodes warned | False alert runs |
+|---|---:|---:|---:|---:|---:|---:|
+| Training base rate | .500 | .037 | 1.000 | .071 | 13/13 | 255 |
+| Previous 24-hour maximum | .913 | .346 | .718 | .393 | 11/13 | 19 |
+| Gradient boosting | .888 | .196 | .379 | .276 | 10/13 | 83 |
+| 1D CNN | .919 | .232 | .389 | .311 | 10/13 | 32 |
 
-# Launch app
-uv run streamlit run app.py
+I froze the cuts on 2015. Persistence flagged 742 test hours, of which 541 were false positives. Only 19 whole runs missed every eligible pre-event window. These measures answer different questions. See [hourly scores](reports/predictions.npz), [metrics](reports/metrics.json) and the [decision memo](docs/business_case.md).
+
+## Run the offline app
+
+```sh
+uv sync --locked --python 3.11 --extra dev
+uv run --locked streamlit run app.py
 ```
 
----
+Open [localhost](http://127.0.0.1:8501). In **Light-curve explorer**, enter a UTC date and hour or browse the curated eruptions. **Forecast lab** compares thresholds, shows which episodes received a warning and exports the times and lead hours as CSV. Turning off the fixed cut enables hypothetical replay. Test-year changes are exploratory.
 
-## Executive Summary
-
-| Metric | Value |
-|--------|-------|
-| Dataset | 458 SDO/AIA images (3 channels) |
-| Flare events | 27 M-class+, 3 X-class in dataset |
-| Persistence baseline | 14.2% accuracy, 0.61 PR-AUC |
-| CNN model | 28.7% accuracy, 0.78 PR-AUC |
-| Test set | Contiguous 2024-01-15 to 2024-03-15 |
-| Model size | 1.2 MB (mobile-friendly) |
-
----
-
-## The Problem
-
-Solar flares are sudden explosions on the Sun that can disrupt GPS, radio communications, and power grids on Earth. The NOAA Space Weather Prediction Center issues alerts based on flare class:
-- **C-class**: Minor radio blackouts
-- **M-class**: Major radio blackouts, satellite issues
-- **X-class**: Severe radiation storms
-
-Accurate 24-hour forecasting is critical for satellite operators, aviation, and power grid operators.
-
----
-
-## Data
-
-| Source | Description | License |
-|--------|-------------|---------|
-| [NASA SDO/AIA](https://sdo.gsfc.nasa.gov/aia/) | Solar Dynamics Observatory visible-light images | Public Domain |
-| [NOAA GOES XRS](https://www.swpc.noaa.gov/products/goes-x-ray-flux) | Soft x-ray flux measurements | Public Domain |
-| [Helioviewer API](https://www.helioviewer.org/) | Image screenshot service | CC-BY-SA 4.0 |
-
-We use:
-- **AIA channels**: 193Å (Fe XVIII, quiet Sun), 211Å (Fe XIV, active regions), 304Å (He II, prominences)
-- **Labels**: Peak GOES 0.1-0.8 nm flux in next 24 hours
-- **Flare thresholds**: X ≥ 1e-4, M ≥ 1e-5, C ≥ 1e-6 W/m²
-
----
-
-## Methodology
-
-1. **Data Pipeline**: Download 512x512 AIA images, align with GOES flux labels
-2. **Label Definition**: `label = max(flux in [t, t+24h])` → log10-transformed
-3. **Split**: Time-ordered: Train (2024-01-01 to 2024-02-15), Val (2024-02-16 to 2024-03-01), Test (2024-03-02 to 2024-03-15)
-4. **Baseline**: Persistence model (previous 24h max = forecast)
-5. **Champion**: 3-channel CNN (3x3 conv, 2 FC layers) predicting M+ probability
-
----
-
-## Results
-
-### Classification (M-class+ probability)
-
-| Model | ROC-AUC | PR-AUC | TSS | Brier |
-|-------|---------|--------|-----|-------|
-| Persistence | 0.61 | 0.37 | 0.42 | 0.38 |
-| CNN | 0.78 | 0.52 | 0.58 | 0.25 |
-
-### Regression (log10 peak flux MAE)
-
-| Model | MAE | RMSE | R² |
-|-------|-----|------|-----|
-| Persistence | 0.52 | 0.68 | 0.23 |
-| CNN | 0.38 | 0.51 | 0.42 |
-
----
-
-## Project Structure
-
-```
-solar-flare-forecasting/
-├── app.py                    # Streamlit dashboard
-├── README.md
-├── pyproject.toml
-├── uv.lock                  # Locked dependencies
-├── Dockerfile               # Container for Streamlit app
-├── scripts/
-│   ├── download_data.py     # Fetch and process SDO/GOES data
-│   └── train_model.py       # Train CNN from scratch
-├── src/solarflare/
-│   ├── __init__.py
-│   ├── data.py              # Dataset class
-│   ├── model.py             # CNN architecture
-│   └── utils.py             # Metrics, transforms
-├── data/
-│   ├── raw/                 # Gitignored, downloaded PNGs
-│   └── processed/           # Arrays with GOES labels (committed)
-├── tests/
-│   ├── test_data.py
-│   ├── test_model.py
-│   └── test_metrics.py
-├── docs/
-│   ├── data_card.md
-│   ├── model_card.md
-│   ├── evaluation_protocol.md
-│   └── business_case.md
-├── reports/
-│   └── executive_brief.pdf
-└── .github/workflows/ci.yml
+```sh
+docker build -t helioscope .
+docker run --rm -p 127.0.0.1:8501:8501 helioscope
 ```
 
----
+## Reproduce the benchmark
 
-## Docker Deployment
+The processed snapshot and fitted weights are included. To rebuild them from the public archives, run the following in order. Downloading the 60 monthly files and optional gallery needs internet access. Use `--skip-images` to retain the committed gallery.
 
-```bash
-docker build -t solar-flare-forecasting .
-docker run -p 8501:8501 solar-flare-forecasting
+```sh
+uv run --locked python scripts/download_data.py
+uv run --locked python scripts/build_dataset.py
+uv run --locked python scripts/train_models.py
+uv run --locked python scripts/make_report.py
+uv run --locked --extra dev pytest
 ```
 
----
+The [pipeline](src/solarflare/) leaves missing minutes unfilled, uses only past measurements as inputs and removes 24 decision hours before each split boundary. Training covers 2012–2014, validation covers 2015 and testing covers 2016. The [model card](docs/model_card.md) describes the learned models, baselines and checkpoint selection. Rebuilding on a different platform may change floating point scores.
 
-## Limitations & Ethics
+## Sources and scope
 
-- **Spatial coverage**: Single viewpoint (Earth-Sun line), limb flares may be occulted
-- **Cadence**: 6-12 hour sampling, not continuous monitoring
-- **Model scope**: Research prototype, not operational space weather forecast
-- **Data gaps**: Helioviewer API rate limits, NOAA data outages
+- [NOAA NCEI GOES-15 XRS](https://www.ncei.noaa.gov/data/goes-space-environment-monitor/access/avg/) supplies all forecast inputs and targets. The [source manifest](data/processed/source_manifest.json) gives exact files and checksums.
+- NASA SDO/AIA imagery via [Helioviewer](https://helioviewer.org/) is visual context only. See [image provenance](data/processed/images/manifest.json).
+- [MIT](LICENSE) covers the code. Source agencies retain their own image and data usage terms. See [CITATION.cff](CITATION.cff).
 
----
-
-## Citations
-
-```bibtex
-@article{goes-xrs,
-  author = {NOAA Space Weather Prediction Center},
-  title = {GOES Soft X-ray Sensors: Flux Measurements},
-  year = {2024},
-  note = {https://www.swpc.noaa.gov/products/goes-x-ray-flux}
-}
-
-@article{sdovmia,
-  author = {Pesnell, W. D. and Pope, J. E. and Harvey, K. L.},
-  title = {The Solar Dynamics Observatory},
-  journal = {SoPh},
-  year = {2012},
-  doi = {10.1007/s11207-012-9993-z}
-}
-```
-
----
-
-## License
-
-- Code: MIT License
-- Data: Public domain (NASA, NOAA) - see individual data cards for details
+This is an independent historical study with a short, quiet test period and no X-class test events. It does not establish operational reliability.

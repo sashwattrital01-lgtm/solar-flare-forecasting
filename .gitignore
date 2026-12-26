@@ -1,42 +1,9 @@
-# Python
+.venv/
 __pycache__/
+.pytest_cache/
+.ruff_cache/
 *.pyc
-*.pyo
-*.pyd
-*.egg-info/
-.dist/
-.build/
-venv/
-.env/
-.venv/
-
-# Data
 data/raw/
-*.png  # Raw Helioviewer screenshots
-data/processed/*.npz  # Processed arrays (too large for git)
-goes_labels.json  # Raw GOES labels
-
-# Model checkpoints
-data/processed/checkpoint.pt
-
-# Streamlit
-.streamlit/
-
-# Jupyter
-*.ipynb
-
-# Docker
-.dockerinit
-
-# Environment
-.venv/
-venv/
-ENV/
-
-# Office files
-*.pptx
-*.docx
-
-# Sensitive data
-*.key
-*.pem
+*.egg-info/
+.streamlit/secrets.toml
+*.tmp

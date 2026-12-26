@@ -1,24 +1,9 @@
 cff-version: 1.2.0
-title: Solar Flare Forecasting - Next-24h Flare Prediction from SDO/AIA Images and NOAA GOES X-ray Flux
-message: "Original implementation for NASA data-science portfolio project. Use of NASA SDO/AIA and NOAA GOES data acknowledged."
-type: software
+message: "Please cite this software and credit NOAA NCEI, NASA SDO/AIA and Helioviewer."
+title: "Helioscope - Solar Flare Forecasting"
 authors:
-- family-names: "Forecasting"
-  given-names: "Solar"
-  email: "solar-flare-forecasting@users.noreply.github.com"
-  ORCID: "0000-0000-0000-0000"
-references:
-- type: software
-  title: Solar Dynamics Observatory (SDO)
-  author:
-  - family-names: "Pesnell"
-    given-names: "W. D."
-  year: 2012
-  doi: "10.1007/s11207-012-9993-z"
-- type: dataset
-  title: "NOAA GOES X-ray Flux"
-  author:
-  - family-names: "NOAA SWPC"
-    given-names: ""
-  year: 2024
-  url: "https://services.swpc.noaa.gov/json/goes/primary/xrays-1-day.json"
+  - name: "Solar Flare Forecasting Project"
+version: "0.2.0"
+date-released: 2026-12-26
+license: MIT
+repository-code: "https://github.com/sashwattrital01-lgtm/solar-flare-forecasting"

@@ -1,0 +1,177 @@
+{
+  "build_drops": {
+    "candidate_hourly_rows": 43824,
+    "dropped_future_coverage": 1602,
+    "dropped_incomplete_windows": 1399,
+    "dropped_nonfinite_features": 4909,
+    "dropped_outside_splits_or_purge": 49
+  },
+  "cleaning": {
+    "minute_imputation": "none",
+    "minutes_expected": 2630880,
+    "raw_missing_xrsa": 105464,
+    "raw_missing_xrsb": 105464
+  },
+  "decision_cadence": "1 hour at :00 UTC",
+  "events": {
+    "by_year": {
+      "2012": {
+        "episodes_m1_plus": 78,
+        "x_class": 6
+      },
+      "2013": {
+        "episodes_m1_plus": 78,
+        "x_class": 11
+      },
+      "2014": {
+        "episodes_m1_plus": 138,
+        "x_class": 14
+      },
+      "2015": {
+        "episodes_m1_plus": 87,
+        "x_class": 2
+      },
+      "2016": {
+        "episodes_m1_plus": 13,
+        "x_class": 0
+      }
+    },
+    "definition": "contiguous XRSB >= 1e-5 W/m^2 runs merged when separated by < 6 h",
+    "merge_gap_hours": 6,
+    "total": 394
+  },
+  "feature_count": 39,
+  "feature_names": [
+    "cur_log_flux_5m",
+    "log_flux_30m_ago",
+    "log_flux_1h_ago",
+    "log_flux_3h_ago",
+    "log_flux_6h_ago",
+    "log_flux_12h_ago",
+    "mean_1h",
+    "mean_3h",
+    "mean_6h",
+    "mean_12h",
+    "mean_24h",
+    "max_1h",
+    "max_3h",
+    "max_6h",
+    "max_24h",
+    "min_24h",
+    "std_24h",
+    "slope_30m_per_h",
+    "slope_1h_per_h",
+    "slope_3h_per_h",
+    "slope_6h_per_h",
+    "slope_12h_per_h",
+    "decay_from_peak",
+    "minutes_ge_C_1h",
+    "minutes_ge_C_3h",
+    "minutes_ge_C_24h",
+    "minutes_ge_M_1h",
+    "minutes_ge_M_24h",
+    "minutes_ge_X_24h",
+    "minutes_since_C",
+    "minutes_since_M",
+    "hard_current",
+    "hard_1h",
+    "hard_6h",
+    "hard_24h",
+    "hard_change_1h_vs_6h",
+    "abs_diff_1h",
+    "abs_diff_6h",
+    "abs_diff_24h"
+  ],
+  "future_coverage_rule": {
+    "min_valid_fraction": 0.9,
+    "min_valid_minutes": 1296
+  },
+  "generated_utc": "2026-12-26T05:29:23Z",
+  "input_window": "[t - 24 h, t) 1-minute XRSA/XRSB",
+  "label_definition": "max XRSB (1-8 A) in [t, t + 24 h) >= 1e-5 W/m^2 (M1.0+)",
+  "source": "NOAA NCEI GOES-15 XRS 1-minute average (netCDF), 2012-2016",
+  "source_files": {
+    "count": 60,
+    "manifest_sha256": "411a216e443356a7875acbee798ba9a662ab8c2ee96dff2776b19a59da322403",
+    "total_bytes": 84351588
+  },
+  "splits": {
+    "boundary_test_start": "2016-01-01 00:00:00",
+    "boundary_val_start": "2015-01-01 00:00:00",
+    "purge_hours": 24,
+    "test": "2016-01-01 00:00:00 to 2017-01-01 00:00:00 minus forecast horizon",
+    "train": "<= 2015-01-01 00:00:00 minus 25 h (purge)",
+    "validation": "2015-01-01 00:00:00 to 2016-01-01 00:00:00 minus 25 h (purge)"
+  },
+  "study_years": [
+    2012,
+    2013,
+    2014,
+    2015,
+    2016
+  ],
+  "summary": {
+    "splits": {
+      "test": {
+        "end_utc": "2016-12-31 00:00:00",
+        "negatives": 7358,
+        "positive_rate": 0.036659,
+        "positive_rows_in_strongest_class": {
+          "M": 280,
+          "X": 0
+        },
+        "positives": 280,
+        "rows": 7638,
+        "start_utc": "2016-01-01 00:00:00"
+      },
+      "train": {
+        "end_utc": "2014-12-30 23:00:00",
+        "negatives": 17794,
+        "positive_rate": 0.242583,
+        "positive_rows_in_strongest_class": {
+          "M": 4994,
+          "X": 705
+        },
+        "positives": 5699,
+        "rows": 23493,
+        "start_utc": "2012-01-02 00:00:00"
+      },
+      "validation": {
+        "end_utc": "2015-12-30 22:00:00",
+        "negatives": 5915,
+        "positive_rate": 0.192822,
+        "positive_rows_in_strongest_class": {
+          "M": 1374,
+          "X": 39
+        },
+        "positives": 1413,
+        "rows": 7328,
+        "start_utc": "2015-01-01 00:00:00"
+      }
+    },
+    "total_negatives": 31067,
+    "total_positives": 7392,
+    "total_rows": 38459
+  },
+  "thresholds_wm2": {
+    "C": 1e-06,
+    "M": 1e-05,
+    "X": 0.0001
+  },
+  "version": "0.2.0",
+  "window_spec": {
+    "bin_minutes": 30,
+    "bins": 48,
+    "channels": [
+      "xrsb_mean",
+      "xrsb_max",
+      "xrsa_mean",
+      "xrsa_max"
+    ],
+    "hours": 24,
+    "log_ceil": -2.0,
+    "log_floor": -9.0,
+    "missing_bin_policy": "causal forward fill only, limit 6 bins (3 h)",
+    "stored_dtype": "float16 in dataset.npz"
+  }
+}

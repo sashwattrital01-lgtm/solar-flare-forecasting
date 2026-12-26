@@ -1,8 +1,3 @@
-"""Solar Flare Forecasting Package."""
+"""Solar Flare Forecasting — 24-hour M-class flare prediction from GOES-15 XRS."""
 
-__version__ = "0.1.0"
-
-from solarflare.data import SolarFlareDataset
-from solarflare.model import FlareCNN
-
-__all__ = ["SolarFlareDataset", "FlareCNN"]
+__version__ = "0.2.0"

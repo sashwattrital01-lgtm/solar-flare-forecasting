@@ -1,0 +1,362 @@
+[
+  {
+    "file": "g15_xrs_1m_20120101_20120131.nc",
+    "url": "https://www.ncei.noaa.gov/data/goes-space-environment-monitor/access/avg/2012/01/goes15/netcdf/g15_xrs_1m_20120101_20120131.nc",
+    "bytes": 1433360,
+    "sha256": "d569db09f6557d2f4e0ccc8369e9ef15d1cf928944b81284b53edc2d295f6fe3"
+  },
+  {
+    "file": "g15_xrs_1m_20120201_20120229.nc",
+    "url": "https://www.ncei.noaa.gov/data/goes-space-environment-monitor/access/avg/2012/02/goes15/netcdf/g15_xrs_1m_20120201_20120229.nc",
+    "bytes": 1341168,
+    "sha256": "eaf1098d51e6fd0572993c5c9792d1bbb40adbd1033666092bc489f18ec07cdd"
+  },
+  {
+    "file": "g15_xrs_1m_20120301_20120331.nc",
+    "url": "https://www.ncei.noaa.gov/data/goes-space-environment-monitor/access/avg/2012/03/goes15/netcdf/g15_xrs_1m_20120301_20120331.nc",
+    "bytes": 1387280,
+    "sha256": "01818143d0b241b39cf542f56729f1ee81a5154ec3dc14073f6128240530de57"
+  },
+  {
+    "file": "g15_xrs_1m_20120401_20120430.nc",
+    "url": "https://www.ncei.noaa.gov/data/goes-space-environment-monitor/access/avg/2012/04/goes15/netcdf/g15_xrs_1m_20120401_20120430.nc",
+    "bytes": 1387264,
+    "sha256": "12529b0cc491b014d87698585c699d4f9f752ee505aea9eecf2948941566946a"
+  },
+  {
+    "file": "g15_xrs_1m_20120501_20120531.nc",
+    "url": "https://www.ncei.noaa.gov/data/goes-space-environment-monitor/access/avg/2012/05/goes15/netcdf/g15_xrs_1m_20120501_20120531.nc",
+    "bytes": 1433360,
+    "sha256": "c663633a60aaa0a53c01d189129cee37cf43cd22b2601f40171c11bfcf617361"
+  },
+  {
+    "file": "g15_xrs_1m_20120601_20120630.nc",
+    "url": "https://www.ncei.noaa.gov/data/goes-space-environment-monitor/access/avg/2012/06/goes15/netcdf/g15_xrs_1m_20120601_20120630.nc",
+    "bytes": 1387264,
+    "sha256": "2f4e0e37f632f16be9cfd0d9aea75d880b8f4ee52c3441db125a523f3eef7981"
+  },
+  {
+    "file": "g15_xrs_1m_20120701_20120731.nc",
+    "url": "https://www.ncei.noaa.gov/data/goes-space-environment-monitor/access/avg/2012/07/goes15/netcdf/g15_xrs_1m_20120701_20120731.nc",
+    "bytes": 1433360,
+    "sha256": "258c739d08f0d8644de14678b910dd01bd65a3f76fa6dce4e6970bb19b761cae"
+  },
+  {
+    "file": "g15_xrs_1m_20120801_20120831.nc",
+    "url": "https://www.ncei.noaa.gov/data/goes-space-environment-monitor/access/avg/2012/08/goes15/netcdf/g15_xrs_1m_20120801_20120831.nc",
+    "bytes": 1433360,
+    "sha256": "137e4baf8e620a2f5be8fa4faeb6079430a5ff2ffb4d529d1b1b7bf9a65482a4"
+  },
+  {
+    "file": "g15_xrs_1m_20120901_20120930.nc",
+    "url": "https://www.ncei.noaa.gov/data/goes-space-environment-monitor/access/avg/2012/09/goes15/netcdf/g15_xrs_1m_20120901_20120930.nc",
+    "bytes": 1387264,
+    "sha256": "473c913f79d17dda8885a13e29416e0af0c128920309cc72fb64c7a89078c06d"
+  },
+  {
+    "file": "g15_xrs_1m_20121001_20121031.nc",
+    "url": "https://www.ncei.noaa.gov/data/goes-space-environment-monitor/access/avg/2012/10/goes15/netcdf/g15_xrs_1m_20121001_20121031.nc",
+    "bytes": 1387280,
+    "sha256": "ef2b6d3f640d1566e5df8e89afa9fb5d7772fd8b4db5fdfe35b3044c6a4e68c3"
+  },
+  {
+    "file": "g15_xrs_1m_20121101_20121130.nc",
+    "url": "https://www.ncei.noaa.gov/data/goes-space-environment-monitor/access/avg/2012/11/goes15/netcdf/g15_xrs_1m_20121101_20121130.nc",
+    "bytes": 1387264,
+    "sha256": "07dc9c864c8aa3d3dd0222907d6e616eff37caa8a867609f03452a987b3da48e"
+  },
+  {
+    "file": "g15_xrs_1m_20121201_20121231.nc",
+    "url": "https://www.ncei.noaa.gov/data/goes-space-environment-monitor/access/avg/2012/12/goes15/netcdf/g15_xrs_1m_20121201_20121231.nc",
+    "bytes": 1433360,
+    "sha256": "d18e430b698ba36e84cddd46fc4e37abe996a3213f8983e779dcd2122f75af71"
+  },
+  {
+    "file": "g15_xrs_1m_20130101_20130131.nc",
+    "url": "https://www.ncei.noaa.gov/data/goes-space-environment-monitor/access/avg/2013/01/goes15/netcdf/g15_xrs_1m_20130101_20130131.nc",
+    "bytes": 1433360,
+    "sha256": "620d4fee6d001d4acef6dfa1f0bbbcb22e16b34c82965646bec873c0d2da02aa"
+  },
+  {
+    "file": "g15_xrs_1m_20130201_20130228.nc",
+    "url": "https://www.ncei.noaa.gov/data/goes-space-environment-monitor/access/avg/2013/02/goes15/netcdf/g15_xrs_1m_20130201_20130228.nc",
+    "bytes": 1295072,
+    "sha256": "ad155db75799b84e0d595bbd29c7d7b1879a1efe8e6f216529eb3bd102923b1e"
+  },
+  {
+    "file": "g15_xrs_1m_20130301_20130331.nc",
+    "url": "https://www.ncei.noaa.gov/data/goes-space-environment-monitor/access/avg/2013/03/goes15/netcdf/g15_xrs_1m_20130301_20130331.nc",
+    "bytes": 1433612,
+    "sha256": "b54e29ec124b79c7e398e1cab434b2787406fdfa41ae31929333217a4cd5d28a"
+  },
+  {
+    "file": "g15_xrs_1m_20130401_20130430.nc",
+    "url": "https://www.ncei.noaa.gov/data/goes-space-environment-monitor/access/avg/2013/04/goes15/netcdf/g15_xrs_1m_20130401_20130430.nc",
+    "bytes": 1387264,
+    "sha256": "711fa912f466a1f85fc42d2bff3820c446e87a38600a86ddd76cced97fe2dac1"
+  },
+  {
+    "file": "g15_xrs_1m_20130501_20130531.nc",
+    "url": "https://www.ncei.noaa.gov/data/goes-space-environment-monitor/access/avg/2013/05/goes15/netcdf/g15_xrs_1m_20130501_20130531.nc",
+    "bytes": 1433360,
+    "sha256": "101e4b1ebdaae06df8eee5a1442b0de7eed2386f392c9552c02b8d321fbcac80"
+  },
+  {
+    "file": "g15_xrs_1m_20130601_20130630.nc",
+    "url": "https://www.ncei.noaa.gov/data/goes-space-environment-monitor/access/avg/2013/06/goes15/netcdf/g15_xrs_1m_20130601_20130630.nc",
+    "bytes": 1387264,
+    "sha256": "4ca24d9d524fe19f8640b1e8fbd54a1f3f7e81d47843895985f09f8f14792241"
+  },
+  {
+    "file": "g15_xrs_1m_20130701_20130731.nc",
+    "url": "https://www.ncei.noaa.gov/data/goes-space-environment-monitor/access/avg/2013/07/goes15/netcdf/g15_xrs_1m_20130701_20130731.nc",
+    "bytes": 1433360,
+    "sha256": "ccd8fe6d1b19f039b9c53de5292191f8bd7ee13b9c7f1268039c72bc36f85ba0"
+  },
+  {
+    "file": "g15_xrs_1m_20130801_20130831.nc",
+    "url": "https://www.ncei.noaa.gov/data/goes-space-environment-monitor/access/avg/2013/08/goes15/netcdf/g15_xrs_1m_20130801_20130831.nc",
+    "bytes": 1433360,
+    "sha256": "8a3070ad9dec5d0277b1d20ba27ca7a270c499961db7e8d129470ed8acf7571f"
+  },
+  {
+    "file": "g15_xrs_1m_20130901_20130930.nc",
+    "url": "https://www.ncei.noaa.gov/data/goes-space-environment-monitor/access/avg/2013/09/goes15/netcdf/g15_xrs_1m_20130901_20130930.nc",
+    "bytes": 1387264,
+    "sha256": "7ada475d8080452db7c96387623a7b17f60f4c1ae4a3d36b99aaabda33f34378"
+  },
+  {
+    "file": "g15_xrs_1m_20131001_20131031.nc",
+    "url": "https://www.ncei.noaa.gov/data/goes-space-environment-monitor/access/avg/2013/10/goes15/netcdf/g15_xrs_1m_20131001_20131031.nc",
+    "bytes": 1433360,
+    "sha256": "c66d872f423fad4235bd3b2328102014c7e80058c9c434e4fee923cbd46c5583"
+  },
+  {
+    "file": "g15_xrs_1m_20131101_20131130.nc",
+    "url": "https://www.ncei.noaa.gov/data/goes-space-environment-monitor/access/avg/2013/11/goes15/netcdf/g15_xrs_1m_20131101_20131130.nc",
+    "bytes": 1387264,
+    "sha256": "f404442a6133a127f28a2edc7bcefdd54244657133191e6a8947d4d56760952d"
+  },
+  {
+    "file": "g15_xrs_1m_20131201_20131231.nc",
+    "url": "https://www.ncei.noaa.gov/data/goes-space-environment-monitor/access/avg/2013/12/goes15/netcdf/g15_xrs_1m_20131201_20131231.nc",
+    "bytes": 1433360,
+    "sha256": "697de2814af2b7c0446dc5f45c76980276682b30f2731ecdb70642b900c6d50c"
+  },
+  {
+    "file": "g15_xrs_1m_20140101_20140131.nc",
+    "url": "https://www.ncei.noaa.gov/data/goes-space-environment-monitor/access/avg/2014/01/goes15/netcdf/g15_xrs_1m_20140101_20140131.nc",
+    "bytes": 1433620,
+    "sha256": "f189cb17ef04305f525423c0e424e98425321a9a4385f572688ab1f9ffa17758"
+  },
+  {
+    "file": "g15_xrs_1m_20140201_20140228.nc",
+    "url": "https://www.ncei.noaa.gov/data/goes-space-environment-monitor/access/avg/2014/02/goes15/netcdf/g15_xrs_1m_20140201_20140228.nc",
+    "bytes": 1295332,
+    "sha256": "f673609a70ad8bc798012c7fadf8dc58b4b2a69f256a94dfd54941be4a0554b1"
+  },
+  {
+    "file": "g15_xrs_1m_20140301_20140331.nc",
+    "url": "https://www.ncei.noaa.gov/data/goes-space-environment-monitor/access/avg/2014/03/goes15/netcdf/g15_xrs_1m_20140301_20140331.nc",
+    "bytes": 1433620,
+    "sha256": "3e343f175c19707ed3aa7c01ffae96450306395dd2d8a697c3d629b32d13bcbc"
+  },
+  {
+    "file": "g15_xrs_1m_20140401_20140430.nc",
+    "url": "https://www.ncei.noaa.gov/data/goes-space-environment-monitor/access/avg/2014/04/goes15/netcdf/g15_xrs_1m_20140401_20140430.nc",
+    "bytes": 1387524,
+    "sha256": "7fc78e873a69c96d7fbbec56d4dc11a9f2f1be94e5e3d482d7abe7413f0270f5"
+  },
+  {
+    "file": "g15_xrs_1m_20140501_20140531.nc",
+    "url": "https://www.ncei.noaa.gov/data/goes-space-environment-monitor/access/avg/2014/05/goes15/netcdf/g15_xrs_1m_20140501_20140531.nc",
+    "bytes": 1433620,
+    "sha256": "81012538f03726035be8eba84225525ba87afd815bb6f8d2c01ec81dd1711ff5"
+  },
+  {
+    "file": "g15_xrs_1m_20140601_20140630.nc",
+    "url": "https://www.ncei.noaa.gov/data/goes-space-environment-monitor/access/avg/2014/06/goes15/netcdf/g15_xrs_1m_20140601_20140630.nc",
+    "bytes": 1387524,
+    "sha256": "273a0b73d7612e7020f56fa07fdb636dcba6d5d1eec7835065452730eec103a2"
+  },
+  {
+    "file": "g15_xrs_1m_20140701_20140731.nc",
+    "url": "https://www.ncei.noaa.gov/data/goes-space-environment-monitor/access/avg/2014/07/goes15/netcdf/g15_xrs_1m_20140701_20140731.nc",
+    "bytes": 1433620,
+    "sha256": "9e33d70d9ac3d1657b4c48205f2d6e56aa4b06563c3b930e8a08202a21012e38"
+  },
+  {
+    "file": "g15_xrs_1m_20140801_20140831.nc",
+    "url": "https://www.ncei.noaa.gov/data/goes-space-environment-monitor/access/avg/2014/08/goes15/netcdf/g15_xrs_1m_20140801_20140831.nc",
+    "bytes": 1433620,
+    "sha256": "133dcb51ff6efe61159cb5e236364b2b7c8a86bdb026335f3df7cb681af69a9e"
+  },
+  {
+    "file": "g15_xrs_1m_20140901_20140930.nc",
+    "url": "https://www.ncei.noaa.gov/data/goes-space-environment-monitor/access/avg/2014/09/goes15/netcdf/g15_xrs_1m_20140901_20140930.nc",
+    "bytes": 1387524,
+    "sha256": "eae7468ad45deb8950ac90311066cbb3e0d153fb78d55840338cefef92746c67"
+  },
+  {
+    "file": "g15_xrs_1m_20141001_20141031.nc",
+    "url": "https://www.ncei.noaa.gov/data/goes-space-environment-monitor/access/avg/2014/10/goes15/netcdf/g15_xrs_1m_20141001_20141031.nc",
+    "bytes": 1433612,
+    "sha256": "c3c3320a63b63935162cfec14a63f4527073247642b845f4bcbcee8a7653df63"
+  },
+  {
+    "file": "g15_xrs_1m_20141101_20141130.nc",
+    "url": "https://www.ncei.noaa.gov/data/goes-space-environment-monitor/access/avg/2014/11/goes15/netcdf/g15_xrs_1m_20141101_20141130.nc",
+    "bytes": 1387516,
+    "sha256": "a6ae871c4c476864d3e424dbbe34f213c2fe84bc910330195198b18cf3e3ce01"
+  },
+  {
+    "file": "g15_xrs_1m_20141201_20141231.nc",
+    "url": "https://www.ncei.noaa.gov/data/goes-space-environment-monitor/access/avg/2014/12/goes15/netcdf/g15_xrs_1m_20141201_20141231.nc",
+    "bytes": 1433612,
+    "sha256": "dcbd72ea59ef7599f8638d052486f9d4cd1f4b915a89cee8254de86b3dc1c009"
+  },
+  {
+    "file": "g15_xrs_1m_20150101_20150131.nc",
+    "url": "https://www.ncei.noaa.gov/data/goes-space-environment-monitor/access/avg/2015/01/goes15/netcdf/g15_xrs_1m_20150101_20150131.nc",
+    "bytes": 1433612,
+    "sha256": "b8de0cd4bc116011fba960a5c0b5311d1df4b8deff1fc187f12976171c66a663"
+  },
+  {
+    "file": "g15_xrs_1m_20150201_20150228.nc",
+    "url": "https://www.ncei.noaa.gov/data/goes-space-environment-monitor/access/avg/2015/02/goes15/netcdf/g15_xrs_1m_20150201_20150228.nc",
+    "bytes": 1295324,
+    "sha256": "81b987cc31f7c86f9bf58c5750d2bbd8ec5a86211e6827250eb04661e18b4e02"
+  },
+  {
+    "file": "g15_xrs_1m_20150301_20150331.nc",
+    "url": "https://www.ncei.noaa.gov/data/goes-space-environment-monitor/access/avg/2015/03/goes15/netcdf/g15_xrs_1m_20150301_20150331.nc",
+    "bytes": 1433612,
+    "sha256": "49d7021e1f7083203135258ea9288bca76025fed62fe6cf88d6d40d20eb0f96f"
+  },
+  {
+    "file": "g15_xrs_1m_20150401_20150430.nc",
+    "url": "https://www.ncei.noaa.gov/data/goes-space-environment-monitor/access/avg/2015/04/goes15/netcdf/g15_xrs_1m_20150401_20150430.nc",
+    "bytes": 1387516,
+    "sha256": "e48ad10f6f45158ef147c1a6d1f6b16a1cf20a1e08c179c95b505e7fc5f68896"
+  },
+  {
+    "file": "g15_xrs_1m_20150501_20150531.nc",
+    "url": "https://www.ncei.noaa.gov/data/goes-space-environment-monitor/access/avg/2015/05/goes15/netcdf/g15_xrs_1m_20150501_20150531.nc",
+    "bytes": 1433612,
+    "sha256": "bfd1d849e5ecb4292cb67508ce84d111ba0dd6c7691504b7ea36ee020c9c1b7d"
+  },
+  {
+    "file": "g15_xrs_1m_20150601_20150630.nc",
+    "url": "https://www.ncei.noaa.gov/data/goes-space-environment-monitor/access/avg/2015/06/goes15/netcdf/g15_xrs_1m_20150601_20150630.nc",
+    "bytes": 1387516,
+    "sha256": "c656c38673bf05163651a40417aaf40ad264ddde0bf477ad737805139a4eb829"
+  },
+  {
+    "file": "g15_xrs_1m_20150701_20150731.nc",
+    "url": "https://www.ncei.noaa.gov/data/goes-space-environment-monitor/access/avg/2015/07/goes15/netcdf/g15_xrs_1m_20150701_20150731.nc",
+    "bytes": 1433612,
+    "sha256": "612ed16c61bcf3cd145ac035de85c82280622c635a9e9ca09a0af5c11fc35468"
+  },
+  {
+    "file": "g15_xrs_1m_20150801_20150831.nc",
+    "url": "https://www.ncei.noaa.gov/data/goes-space-environment-monitor/access/avg/2015/08/goes15/netcdf/g15_xrs_1m_20150801_20150831.nc",
+    "bytes": 1433612,
+    "sha256": "93ce28bd85311dae3b6ed5ef5a78fa1542f0c1d783e655eb656ce48dac15b1d9"
+  },
+  {
+    "file": "g15_xrs_1m_20150901_20150930.nc",
+    "url": "https://www.ncei.noaa.gov/data/goes-space-environment-monitor/access/avg/2015/09/goes15/netcdf/g15_xrs_1m_20150901_20150930.nc",
+    "bytes": 1387516,
+    "sha256": "4eed926d2172f1a09f527b1a454d49446eb0849bf9e9695403f48444fc3cb7a5"
+  },
+  {
+    "file": "g15_xrs_1m_20151001_20151031.nc",
+    "url": "https://www.ncei.noaa.gov/data/goes-space-environment-monitor/access/avg/2015/10/goes15/netcdf/g15_xrs_1m_20151001_20151031.nc",
+    "bytes": 1433612,
+    "sha256": "a75803167498a8c8700f8e2bfb7a2082f184ce0e067d673be79529c793c088f4"
+  },
+  {
+    "file": "g15_xrs_1m_20151101_20151130.nc",
+    "url": "https://www.ncei.noaa.gov/data/goes-space-environment-monitor/access/avg/2015/11/goes15/netcdf/g15_xrs_1m_20151101_20151130.nc",
+    "bytes": 1387516,
+    "sha256": "6e45388b9b46d6ff590b61ad16e7dd90ed8ccf3b0f8fe268d88b53adff573eb1"
+  },
+  {
+    "file": "g15_xrs_1m_20151201_20151231.nc",
+    "url": "https://www.ncei.noaa.gov/data/goes-space-environment-monitor/access/avg/2015/12/goes15/netcdf/g15_xrs_1m_20151201_20151231.nc",
+    "bytes": 1433612,
+    "sha256": "fa4433d2a32fc58b77894abaadf2c0da99520f60aa89611e2d781604b6044cc4"
+  },
+  {
+    "file": "g15_xrs_1m_20160101_20160131.nc",
+    "url": "https://www.ncei.noaa.gov/data/goes-space-environment-monitor/access/avg/2016/01/goes15/netcdf/g15_xrs_1m_20160101_20160131.nc",
+    "bytes": 1433612,
+    "sha256": "cabae6464baacbb16046219d8d1d25b86ecb292de89925aeceb37e595ad44030"
+  },
+  {
+    "file": "g15_xrs_1m_20160201_20160229.nc",
+    "url": "https://www.ncei.noaa.gov/data/goes-space-environment-monitor/access/avg/2016/02/goes15/netcdf/g15_xrs_1m_20160201_20160229.nc",
+    "bytes": 1341420,
+    "sha256": "ae3317ad6124ec359953880c240c65d64b4984acd4ce87bef8884de0b22d89f4"
+  },
+  {
+    "file": "g15_xrs_1m_20160301_20160331.nc",
+    "url": "https://www.ncei.noaa.gov/data/goes-space-environment-monitor/access/avg/2016/03/goes15/netcdf/g15_xrs_1m_20160301_20160331.nc",
+    "bytes": 1387532,
+    "sha256": "9b7b02ef9f06698e80b1f21c6dc5a31a4e0f65fc52a50e7004b5d49d5e9f1544"
+  },
+  {
+    "file": "g15_xrs_1m_20160401_20160430.nc",
+    "url": "https://www.ncei.noaa.gov/data/goes-space-environment-monitor/access/avg/2016/04/goes15/netcdf/g15_xrs_1m_20160401_20160430.nc",
+    "bytes": 1387516,
+    "sha256": "74268714beae2aa769062ce3d5490526cd576ccce239cad539b6b8a7ea743f09"
+  },
+  {
+    "file": "g15_xrs_1m_20160501_20160531.nc",
+    "url": "https://www.ncei.noaa.gov/data/goes-space-environment-monitor/access/avg/2016/05/goes15/netcdf/g15_xrs_1m_20160501_20160531.nc",
+    "bytes": 1433612,
+    "sha256": "b21c7f72a1d57d590ec3ac3da5e4ae14f6f73023d83b33e1ee204d7773b096df"
+  },
+  {
+    "file": "g15_xrs_1m_20160601_20160630.nc",
+    "url": "https://www.ncei.noaa.gov/data/goes-space-environment-monitor/access/avg/2016/06/goes15/netcdf/g15_xrs_1m_20160601_20160630.nc",
+    "bytes": 1387516,
+    "sha256": "35c4b1002a6e65d4524899ddb1f70c61b36317e5791a88fc92077281024041e0"
+  },
+  {
+    "file": "g15_xrs_1m_20160701_20160731.nc",
+    "url": "https://www.ncei.noaa.gov/data/goes-space-environment-monitor/access/avg/2016/07/goes15/netcdf/g15_xrs_1m_20160701_20160731.nc",
+    "bytes": 1433612,
+    "sha256": "9376dcf16a0e3fa558394a5243e4cf28dffd446940d7259640e94952338edc53"
+  },
+  {
+    "file": "g15_xrs_1m_20160801_20160831.nc",
+    "url": "https://www.ncei.noaa.gov/data/goes-space-environment-monitor/access/avg/2016/08/goes15/netcdf/g15_xrs_1m_20160801_20160831.nc",
+    "bytes": 1433612,
+    "sha256": "7325f3b23d24d57a1ce33d0292957bd9d9b1ad51fb6ad8b09d08423840e99513"
+  },
+  {
+    "file": "g15_xrs_1m_20160901_20160930.nc",
+    "url": "https://www.ncei.noaa.gov/data/goes-space-environment-monitor/access/avg/2016/09/goes15/netcdf/g15_xrs_1m_20160901_20160930.nc",
+    "bytes": 1387516,
+    "sha256": "8b649fb40479b2303c48386bd75230df4c1e420c5007125eef0e24aa1667b604"
+  },
+  {
+    "file": "g15_xrs_1m_20161001_20161031.nc",
+    "url": "https://www.ncei.noaa.gov/data/goes-space-environment-monitor/access/avg/2016/10/goes15/netcdf/g15_xrs_1m_20161001_20161031.nc",
+    "bytes": 1433612,
+    "sha256": "fd67db1b1fd1c4205446748da979a684a04878b7639f3e1d5cb0847867c166d9"
+  },
+  {
+    "file": "g15_xrs_1m_20161101_20161130.nc",
+    "url": "https://www.ncei.noaa.gov/data/goes-space-environment-monitor/access/avg/2016/11/goes15/netcdf/g15_xrs_1m_20161101_20161130.nc",
+    "bytes": 1387516,
+    "sha256": "989131f3e570586d59094f3e1dff389cf3f7b789936f85ffd4931f4872d884db"
+  },
+  {
+    "file": "g15_xrs_1m_20161201_20161231.nc",
+    "url": "https://www.ncei.noaa.gov/data/goes-space-environment-monitor/access/avg/2016/12/goes15/netcdf/g15_xrs_1m_20161201_20161231.nc",
+    "bytes": 1433612,
+    "sha256": "b76dca5289b04a0cbf113605f479501365898fbdcbb4812794d9c8fbdba2c9b9"
+  }
+]

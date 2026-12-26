@@ -1,0 +1,16 @@
+{
+  "rule": "Threshold maximising balanced accuracy on the 2015 validation year; ties by higher F1, then the median of the winning threshold interval. A constant score selects the threshold below the constant (all-positive).",
+  "score_units": {
+    "climatology": "probability",
+    "persistence": "log10 W/m^2 (24 h max)",
+    "hist_gradient_boosting": "probability",
+    "cnn_1d": "probability"
+  },
+  "climatology_train_positive_rate": 0.2425828970331588,
+  "thresholds": {
+    "climatology": -0.7574170976877213,
+    "persistence": -5.424300193786621,
+    "hist_gradient_boosting": 0.12834540009498596,
+    "cnn_1d": 0.15783311426639557
+  }
+}
